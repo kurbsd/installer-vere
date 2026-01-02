@@ -1,0 +1,5 @@
+C:/Users/Administrator/source/repos/VereLinuxInstaller/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/Administrator/source/repos/VereLinuxInstaller/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Administrator/source/repos/VereLinuxInstaller/out/build/x64-debug/VereLinuxInstaller/CMakeFiles/VereLinuxInstaller.dir
+C:/Users/Administrator/source/repos/VereLinuxInstaller/out/build/x64-debug/VereLinuxInstaller/CMakeFiles/edit_cache.dir
+C:/Users/Administrator/source/repos/VereLinuxInstaller/out/build/x64-debug/VereLinuxInstaller/CMakeFiles/rebuild_cache.dir
